@@ -1,6 +1,6 @@
 # Superstore Sales Dashboard (Tableau)
 
-🔗 **View the live interactive dashboard:** [Open in Tableau Public](public.tableau.com/app/profile/varshith.kandikatla/viz/SuperstoreSalesDashboard_17813040592440/SuperstoreSalesPerformanceDashboard_)
+🔗 **View the live interactive dashboard:** [Open in Tableau Public](https://public.tableau.com/app/profile/varshith.kandikatla/viz/SuperstoreSalesDashboard_17813040592440/SuperstoreSalesPerformanceDashboard_)
 
 An interactive Tableau dashboard analysing Superstore sales, profit, and regional performance — with KPIs, a sales trend and 6-month forecast, a regional profit heatmap, and top-product analysis.
 
